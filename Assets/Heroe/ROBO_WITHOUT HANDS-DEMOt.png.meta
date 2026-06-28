@@ -1,0 +1,637 @@
+fileFormatVersion: 2
+guid: 86b4fdaa2ba985d479a5958498dbd2c8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3275469470067513540
+    second: ROBO_WITHOUT HANDS-DEMOt_0
+  - first:
+      213: 1058228915156606578
+    second: ROBO_WITHOUT HANDS-DEMOt_1
+  - first:
+      213: -755311027725274412
+    second: ROBO_WITHOUT HANDS-DEMOt_2
+  - first:
+      213: -3912810665699536393
+    second: ROBO_WITHOUT HANDS-DEMOt_3
+  - first:
+      213: 1883010771932705736
+    second: ROBO_WITHOUT HANDS-DEMOt_4
+  - first:
+      213: -9021580140666832817
+    second: ROBO_WITHOUT HANDS-DEMOt_5
+  - first:
+      213: -2328983900347553471
+    second: ROBO_WITHOUT HANDS-DEMOt_6
+  - first:
+      213: 5171712354338328730
+    second: ROBO_WITHOUT HANDS-DEMOt_7
+  - first:
+      213: -3019210348892462740
+    second: ROBO_WITHOUT HANDS-DEMOt_8
+  - first:
+      213: -1445079566590965874
+    second: ROBO_WITHOUT HANDS-DEMOt_9
+  - first:
+      213: 5028671514445959580
+    second: ROBO_WITHOUT HANDS-DEMOt_10
+  - first:
+      213: 7279398043388356610
+    second: ROBO_WITHOUT HANDS-DEMOt_11
+  - first:
+      213: -1408324117696126425
+    second: ROBO_WITHOUT HANDS-DEMOt_12
+  - first:
+      213: -4479614612577234763
+    second: ROBO_WITHOUT HANDS-DEMOt_13
+  - first:
+      213: 7333908753165421011
+    second: ROBO_WITHOUT HANDS-DEMOt_14
+  - first:
+      213: -3113250594064047849
+    second: ROBO_WITHOUT HANDS-DEMOt_15
+  - first:
+      213: 1607544337738606939
+    second: ROBO_WITHOUT HANDS-DEMOt_16
+  - first:
+      213: -510990409035684475
+    second: ROBO_WITHOUT HANDS-DEMOt_17
+  - first:
+      213: -3649772098176992834
+    second: ROBO_WITHOUT HANDS-DEMOt_18
+  - first:
+      213: 2138373809931730941
+    second: ROBO_WITHOUT HANDS-DEMOt_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ROBO_WITHOUT HANDS-DEMOt_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 191
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c8d20cf02ec47d20800000000000000
+      internalID: 3275469470067513540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROBO_WITHOUT HANDS-DEMOt_1
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 191
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27ed4f277959fae00800000000000000
+      internalID: 1058228915156606578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROBO_WITHOUT HANDS-DEMOt_2
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 191
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d2ff714f989485f0800000000000000
+      internalID: -755311027725274412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROBO_WITHOUT HANDS-DEMOt_3
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 191
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f19e953e67e2b9c0800000000000000
+      internalID: -3912810665699536393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROBO_WITHOUT HANDS-DEMOt_4
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 159
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c37849025cc12a10800000000000000
+      internalID: 1883010771932705736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROBO_WITHOUT HANDS-DEMOt_5
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 160
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f48b5d219a8ecc280800000000000000
+      internalID: -9021580140666832817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROBO_WITHOUT HANDS-DEMOt_6
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 159
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1492e2c6b79cdafd0800000000000000
+      internalID: -2328983900347553471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROBO_WITHOUT HANDS-DEMOt_7
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 159
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a90d5d04cfc95c740800000000000000
+      internalID: 5171712354338328730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROBO_WITHOUT HANDS-DEMOt_8
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 127
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c61e4142f2c9916d0800000000000000
+      internalID: -3019210348892462740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROBO_WITHOUT HANDS-DEMOt_9
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 127
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e878b216acb02fbe0800000000000000
+      internalID: -1445079566590965874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROBO_WITHOUT HANDS-DEMOt_10
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 96
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c915dae691e69c540800000000000000
+      internalID: 5028671514445959580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROBO_WITHOUT HANDS-DEMOt_11
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 96
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20826dad3fd950560800000000000000
+      internalID: 7279398043388356610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROBO_WITHOUT HANDS-DEMOt_12
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 64
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7226b143da0a47ce0800000000000000
+      internalID: -1408324117696126425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROBO_WITHOUT HANDS-DEMOt_13
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 66
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b05fae6e3635d1c0800000000000000
+      internalID: -4479614612577234763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROBO_WITHOUT HANDS-DEMOt_14
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 66
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d98d8f772747c560800000000000000
+      internalID: 7333908753165421011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROBO_WITHOUT HANDS-DEMOt_15
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 67
+        width: 57
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 711e90454138bc4d0800000000000000
+      internalID: -3113250594064047849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROBO_WITHOUT HANDS-DEMOt_16
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 81
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b59a99bde052f4610800000000000000
+      internalID: 1607544337738606939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROBO_WITHOUT HANDS-DEMOt_17
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 79
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 585ebc92ee898e8f0800000000000000
+      internalID: -510990409035684475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROBO_WITHOUT HANDS-DEMOt_18
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 68
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb937013d97695dc0800000000000000
+      internalID: -3649772098176992834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ROBO_WITHOUT HANDS-DEMOt_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 34
+        width: 32
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dffbaf986a70dad10800000000000000
+      internalID: 2138373809931730941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ROBO_WITHOUT HANDS-DEMOt_0: 3275469470067513540
+      ROBO_WITHOUT HANDS-DEMOt_1: 1058228915156606578
+      ROBO_WITHOUT HANDS-DEMOt_10: 5028671514445959580
+      ROBO_WITHOUT HANDS-DEMOt_11: 7279398043388356610
+      ROBO_WITHOUT HANDS-DEMOt_12: -1408324117696126425
+      ROBO_WITHOUT HANDS-DEMOt_13: -4479614612577234763
+      ROBO_WITHOUT HANDS-DEMOt_14: 7333908753165421011
+      ROBO_WITHOUT HANDS-DEMOt_15: -3113250594064047849
+      ROBO_WITHOUT HANDS-DEMOt_16: 1607544337738606939
+      ROBO_WITHOUT HANDS-DEMOt_17: -510990409035684475
+      ROBO_WITHOUT HANDS-DEMOt_18: -3649772098176992834
+      ROBO_WITHOUT HANDS-DEMOt_19: 2138373809931730941
+      ROBO_WITHOUT HANDS-DEMOt_2: -755311027725274412
+      ROBO_WITHOUT HANDS-DEMOt_3: -3912810665699536393
+      ROBO_WITHOUT HANDS-DEMOt_4: 1883010771932705736
+      ROBO_WITHOUT HANDS-DEMOt_5: -9021580140666832817
+      ROBO_WITHOUT HANDS-DEMOt_6: -2328983900347553471
+      ROBO_WITHOUT HANDS-DEMOt_7: 5171712354338328730
+      ROBO_WITHOUT HANDS-DEMOt_8: -3019210348892462740
+      ROBO_WITHOUT HANDS-DEMOt_9: -1445079566590965874
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
