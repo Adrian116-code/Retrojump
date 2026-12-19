@@ -36,7 +36,6 @@ El núcleo jugable se basa en un sistema de **colisiones preciso** entre los per
 | Mover izquierda / derecha | `A` / `D` o `←` / `→` | `J` / `L` |
 | Saltar | `W` o `↑` | `I` |
 | Agacharse / bajar | `S` o `↓` | `K` |
-| Disparar láser | `[TECLA]` | `[TECLA]` |
 
 ## Requisitos
 
