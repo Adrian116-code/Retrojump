@@ -4339,7 +4339,6 @@ GameObject:
   - component: {fileID: 2073873516}
   - component: {fileID: 2073873520}
   - component: {fileID: 2073873519}
-  - component: {fileID: 2073873521}
   m_Layer: 0
   m_Name: Principal
   m_TagString: Untagged
@@ -4507,18 +4506,6 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 4
---- !u!114 &2073873521
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2073873515}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7f1e0ffa332b9dc46be4d6beed958e62, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript1
 --- !u!1 &2089093208
 GameObject:
   m_ObjectHideFlags: 0
@@ -4686,9 +4673,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 2089093208}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1a41e083878c81043baacf807ac1c18f, type: 3}
+  m_Script: {fileID: 11500000, guid: f5a05111c05e91744b016ace0228475d, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::RobotMoveIJKL
+  m_EditorClassIdentifier: Assembly-CSharp::RobotMove
+  Control: 1
+  BulletPrefab: {fileID: 2154467472384052249, guid: e82f66b5d6d8eb04a92380efd2cc84f7, type: 3}
   Speed: 1
   JumpForce: 150
 --- !u!1660057539 &9223372036854775807

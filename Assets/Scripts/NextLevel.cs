@@ -8,7 +8,13 @@ public class NextLevel : MonoBehaviour
     {
         if (collision.CompareTag("Player"))
         {
-            SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
+            int siguiente = SceneManager.GetActiveScene().buildIndex + 1;
+
+            // Tras el ultimo nivel se vuelve al menu
+            if (siguiente < SceneManager.sceneCountInBuildSettings)
+                SceneManager.LoadScene(siguiente);
+            else
+                SceneManager.LoadScene("MenuPrincipal");
         }
     }
    

@@ -5,18 +5,20 @@ using UnityEngine;
 public class Jhon : MonoBehaviour
 {
     public GameObject BulletPrefab;
-    public GameObject ROBOT;
     private float LastShoot;
     public int Health = 3;
 
     // Update is called once per frame
     void Update()
     {
-        Vector3 direction = ROBOT.transform.position - transform.position;
+        RobotMove objetivo = RobotMove.MasCercano(transform.position);
+        if (objetivo == null) return;
+
+        Vector3 direction = objetivo.transform.position - transform.position;
         if (direction.x >= 0.0f) transform.localScale = new Vector3(1.0f, 1.0f, 1.0f);
         else transform.localScale = new Vector3(-1.0f, 1.0f, 1.0f);
 
-        float distance = Mathf.Abs(ROBOT.transform.position.x - transform.position.x);
+        float distance = Mathf.Abs(objetivo.transform.position.x - transform.position.x);
 
         if(distance < 1.0f && Time.time > LastShoot + 0.25f)
         {
@@ -32,10 +34,12 @@ public class Jhon : MonoBehaviour
 
         GameObject bullet = Instantiate(BulletPrefab, transform.position + direction * 0.1f, Quaternion.identity);
         bullet.GetComponent<Bullet>().SetDirection(direction);
+        SonidoNivel.SonarSiSeVe(Efecto.DisparoEnemigo, transform.position);
     }
     public void Hit()
     {
         Health = Health - 1;
+        SonidoNivel.SonarSiSeVe(Health == 0 ? Efecto.MuerteEnemigo : Efecto.GolpeEnemigo, transform.position);
         if (Health == 0) Destroy(gameObject);
     }
 }

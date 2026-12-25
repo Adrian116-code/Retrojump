@@ -5,8 +5,6 @@ using static UnityEngine.RuleTile.TilingRuleOutput;
 
 public class Enemgio : MonoBehaviour
 {
-    public GameObject ROBOT;
-
     private Animator Animator;
     private int Health = 2;
 
@@ -19,33 +17,28 @@ public class Enemgio : MonoBehaviour
 
     public float patrolChangeTime = 3f;
 
-    private bool RobotLive;
-
     void Start()
     {
-        RobotLive = true;
         rb = GetComponent<Rigidbody2D>();
         Animator = GetComponent<Animator>();
     }
 
     void Update()
     {
-        if (RobotLive)
-        {
-            Movimiento();
-        }
+        Movimiento();
     }
 
     private void Movimiento()
     {
-        if (ROBOT == null) return;
+        RobotMove objetivo = RobotMove.MasCercano(transform.position);
+        if (objetivo == null) return;
 
-        float distance = Vector2.Distance( transform.position, ROBOT.transform.position);
+        float distance = Vector2.Distance( transform.position, objetivo.transform.position);
 
         if (distance < chaseDistance)
         {
             Vector2 targetDirection =
-                (ROBOT.transform.position - transform.position).normalized;
+                (objetivo.transform.position - transform.position).normalized;
 
             rb.linearVelocity = new Vector2( targetDirection.x * speed, rb.linearVelocity.y);
 
@@ -84,8 +77,6 @@ public class Enemgio : MonoBehaviour
 
             robotScript.rDamage(directionDamage, 1);
 
-            RobotLive = !robotScript.dead;
-
             //collision.gameObject.GetComponent<RobotMove>().rDamage(directionDamage, 1);
         }
 
@@ -99,6 +90,7 @@ public class Enemgio : MonoBehaviour
     public void Hit()
     {
         Health = Health - 1;
+        SonidoNivel.SonarSiSeVe(Health == 0 ? Efecto.MuerteEnemigo : Efecto.GolpeEnemigo, transform.position);
 
         if (Health == 0)
             Destroy(gameObject);

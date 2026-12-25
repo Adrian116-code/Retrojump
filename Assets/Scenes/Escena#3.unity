@@ -1125,9 +1125,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 2059869689}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1a41e083878c81043baacf807ac1c18f, type: 3}
+  m_Script: {fileID: 11500000, guid: f5a05111c05e91744b016ace0228475d, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::RobotMoveIJKL
+  m_EditorClassIdentifier: Assembly-CSharp::RobotMove
+  Control: 1
+  BulletPrefab: {fileID: 2154467472384052249, guid: e82f66b5d6d8eb04a92380efd2cc84f7, type: 3}
   Speed: 1
   JumpForce: 150
 --- !u!70 &2059869691

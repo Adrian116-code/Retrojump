@@ -7,7 +7,7 @@ public class DeadZone : MonoBehaviour
         if(collision.CompareTag("Player"))
         {
             Debug.Log("se cayo xdddd");
-            collision.GetComponent<RobotMove>().rDamage(Vector2.zero, 99);
+            collision.GetComponent<RobotMove>().Morir();
         }
     }
 }

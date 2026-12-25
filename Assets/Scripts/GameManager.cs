@@ -65,7 +65,7 @@ public class GameManager : MonoBehaviour
 
         if (gameOverText != null)
         {
-            gameOverText.text = "GAME OVER\n\nR - REINICIAR\n - Menú Principal";
+            gameOverText.text = "R - REINICIAR     ESC - MENÃš PRINCIPAL";
         }
     }
     public void ReiniciarEscena()

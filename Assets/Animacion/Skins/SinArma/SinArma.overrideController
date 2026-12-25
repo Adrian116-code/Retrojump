@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: SinArma
+  m_Controller: {fileID: 9100000, guid: 6912caaaf9186ae498af4b2ae8b41f12, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 64fad9c199be4bd45abca02f1780ad70, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: f935b0304022f5a4b8a07c62a59651aa, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: a3c0a13879d0a9a40a2534f3e3a9bbef, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 62c0e7f4b10e436419a93f3432eba03d, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 8b94a561d0acc5544bdbd34780f0bfba, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 72df4a341401b5f41a563c2f0ec706fc, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: b68bd1130ac9f15439a11a542d6d644c, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 660ff5804cb96884bb779542c01495bf, type: 2}
